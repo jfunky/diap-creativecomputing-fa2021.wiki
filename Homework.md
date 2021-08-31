@@ -4,4 +4,4 @@
 
 * Sierra - [Homework, Face](https://editor.p5js.org/sierra-b98/sketches/MTERI99Ap)
 
-* Adrian - <a href="https://editor.p5js.org/adrianrjones/sketches/FijSxibM">[Face] </a>
+* Adrian - <a href="https://editor.p5js.org/adrianrjones/sketches/FijSxibM-" target="_blank">[Face] </a>
