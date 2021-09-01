@@ -5,3 +5,5 @@
 * Sierra - [Homework, Face](https://editor.p5js.org/sierra-b98/sketches/MTERI99Ap)
 
 * Adrian - <a href="https://editor.p5js.org/adrianrjones/sketches/FijSxibM-" target="_blank">[Face] </a>
+
+* Wenjun - [Homework, Face](https://editor.p5js.org/Wenjun/sketches/n_Yx_mxhe)
