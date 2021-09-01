@@ -12,7 +12,7 @@
 
 * Bellón- [la face](https://preview.p5js.org/eltib22/present/1_OfEvWvd)
 
-* Tiffany - https://preview.p5js.org/Lola-libre/present/4uxW0LLah
+* Tiffany - https://editor.p5js.org/Lola-libre/full/4uxW0LLah
 
 * Daniel - https://editor.p5js.org/DanielEduardoAshley/sketches/_ndOHVD4N
 
