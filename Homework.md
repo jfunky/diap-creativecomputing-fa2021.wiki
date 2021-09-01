@@ -8,9 +8,9 @@
 
 * Wenjun - [Homework, Face](https://editor.p5js.org/Wenjun/sketches/n_Yx_mxhe)
 
-Yiyuan - https://preview.p5js.org/tangyiiyuan/present/VA-DUpdAG
+* Yiyuan - https://preview.p5js.org/tangyiiyuan/present/VA-DUpdAG
 
-*Bellón- https://preview.p5js.org/eltib22/present/1_OfEvWvd
+* Bellón- https://preview.p5js.org/eltib22/present/1_OfEvWvd
 
 * Tiffany - https://preview.p5js.org/Lola-libre/present/4uxW0LLah
 
