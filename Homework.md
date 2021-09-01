@@ -10,7 +10,7 @@
 
 * Yiyuan - https://preview.p5js.org/tangyiiyuan/present/VA-DUpdAG
 
-* Bellón- [la face](https://preview.p5js.org/eltib22/present/1_OfEvWvd)
+* Bellón- [la face](https://editor.p5js.org/eltib22/full/1_OfEvWvd)
 
 * Tiffany - https://editor.p5js.org/Lola-libre/full/4uxW0LLah
 
