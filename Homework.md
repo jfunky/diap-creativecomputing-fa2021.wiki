@@ -16,4 +16,6 @@
 
 * Daniel - https://editor.p5js.org/DanielEduardoAshley/sketches/_ndOHVD4N
 
+* Victor - [Homework](https://editor.p5js.org/nighted/sketches/Ud18XbZpA)
+
 * Loretta - https://editor.p5js.org/lorettaaaa/sketches/JiBhnI0vw
