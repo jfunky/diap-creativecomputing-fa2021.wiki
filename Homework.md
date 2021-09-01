@@ -14,4 +14,4 @@ Yiyuan - https://preview.p5js.org/tangyiiyuan/present/VA-DUpdAG
 
 * Tiffany - https://preview.p5js.org/Lola-libre/present/4uxW0LLah
 
-*Daniel - https://editor.p5js.org/DanielEduardoAshley/sketches/_ndOHVD4N
+* Daniel - https://editor.p5js.org/DanielEduardoAshley/sketches/_ndOHVD4N
