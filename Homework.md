@@ -19,3 +19,8 @@
 * Victor - [Homework](https://editor.p5js.org/nighted/sketches/Ud18XbZpA)
 
 * Loretta - https://editor.p5js.org/lorettaaaa/sketches/JiBhnI0vw
+
+* Emily - [Homework 1](https://editor.p5js.org/PeanutEmnms/sketches/05mf7EmsN)
+
+
+## Assignment #2 - due September 22nd
