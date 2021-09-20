@@ -6,7 +6,7 @@
 
 * Adrian - <a href="https://editor.p5js.org/adrianrjones/sketches/FijSxibM-" target="_blank">[Face] </a>
 
-* Wenjun - [Homework, Face](https://editor.p5js.org/Wenjun/sketches/n_Yx_mxhe)
+* Wenjun - [Homework 1, Cat Face](https://editor.p5js.org/Wenjun/sketches/n_Yx_mxhe)
 
 * Yiyuan - https://preview.p5js.org/tangyiiyuan/present/VA-DUpdAG
 
@@ -24,3 +24,5 @@
 
 
 ## Assignment #2 - due September 22nd
+
+* Wenjun - [Homework 2, Cat Face](https://editor.p5js.org/Wenjun/sketches/dMgJM_jUy)
