@@ -26,3 +26,4 @@
 ## Assignment #2 - due September 22nd
 
 * Wenjun - [Homework 2, Cat Face](https://editor.p5js.org/Wenjun/sketches/dMgJM_jUy)
+*Sierra - [Homework 2, Cat Face](https://editor.p5js.org/sierra-b98/sketches/MTERI99Ap)
