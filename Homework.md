@@ -28,3 +28,5 @@
 * Wenjun - [Homework 2, Cat Face](https://editor.p5js.org/Wenjun/sketches/dMgJM_jUy)
 
 * Sierra - [Homework 2, Cat Face](https://editor.p5js.org/sierra-b98/sketches/PCBjHiwNs)
+
+* Yiyuan - https://preview.p5js.org/tangyiiyuan/present/S44tkfHja
