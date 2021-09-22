@@ -32,3 +32,5 @@
 * Yiyuan - https://preview.p5js.org/tangyiiyuan/present/S44tkfHja
 
 * Emily - https://preview.p5js.org/PeanutEmnms/present/vy0tmRbEX
+
+* Adrian - [Homework 2, Face] (https://editor.p5js.org/adrianrjones/sketches/FijSxibM-)
