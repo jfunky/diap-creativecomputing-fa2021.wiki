@@ -30,3 +30,5 @@
 * Sierra - [Homework 2, Cat Face](https://editor.p5js.org/sierra-b98/sketches/PCBjHiwNs)
 
 * Yiyuan - https://preview.p5js.org/tangyiiyuan/present/S44tkfHja
+
+* Emily - https://preview.p5js.org/PeanutEmnms/present/vy0tmRbEX
