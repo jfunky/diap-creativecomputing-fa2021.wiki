@@ -41,4 +41,4 @@
 
 * Bellón - https://editor.p5js.org/eltib22/full/_cqrCkPA0
 
-* Tiffany - [surprise hw2] https://editor.p5js.org/Lola-libre/sketches/FxnjT9ZtD
+* Tiffany - [surprise](https://editor.p5js.org/Lola-libre/sketches/FxnjT9ZtD)
