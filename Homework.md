@@ -35,4 +35,4 @@
 
 * Adrian - [Homework 2, Face](https://editor.p5js.org/adrianrjones/sketches/FijSxibM-)
 
-* Daniel - [Homework 2, Mystique](https://editor.p5js.org/DanielEduardoAshley/sketches/-4OyejzGo)
+* Daniel - [Homework 2, Mickey Reimagined](https://editor.p5js.org/DanielEduardoAshley/sketches/-4OyejzGo)
