@@ -34,3 +34,5 @@
 * Emily - https://preview.p5js.org/PeanutEmnms/present/vy0tmRbEX
 
 * Adrian - [Homework 2, Face](https://editor.p5js.org/adrianrjones/sketches/FijSxibM-)
+
+* Daniel - [Homework 2, Mystique](https://editor.p5js.org/DanielEduardoAshley/sketches/-4OyejzGo)
