@@ -42,3 +42,6 @@
 * Bellón - https://editor.p5js.org/eltib22/full/_cqrCkPA0
 
 * Tiffany - [surprise](https://editor.p5js.org/Lola-libre/sketches/FxnjT9ZtD)
+
+
+## Assignment #3 - due September 29th
