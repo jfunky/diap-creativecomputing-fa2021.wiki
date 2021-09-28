@@ -45,3 +45,5 @@
 
 
 ## Assignment #3 - due September 29th
+
+* Sierra - [Homework 3, sound loop](https://editor.p5js.org/sierra-b98/sketches/P261d9VnD)
