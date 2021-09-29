@@ -52,4 +52,4 @@
 * Daniel - [Homework 3, Bonkers Disney](https://editor.p5js.org/DanielEduardoAshley/sketches/-4OyejzGo)
 * Emily - [Homework 3, Mochi](https://editor.p5js.org/PeanutEmnms/sketches/vBMebjKL3)
 * Loretta -[Homework 3, Olive Wallpaper](https://editor.p5js.org/lorettaaaa/sketches/sykyX3beJ)
-* Tiffany [Stretchy Luna](<iframe src="https://preview.p5js.org/Lola-libre/embed/lRQmWFCXr"></iframe>)
+* Tiffany - [stretch luna](https://editor.p5js.org/Lola-libre/sketches/lRQmWFCXr)
