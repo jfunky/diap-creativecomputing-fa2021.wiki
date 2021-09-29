@@ -48,3 +48,4 @@
 
 * Sierra - [Homework 3, sound loop](https://editor.p5js.org/sierra-b98/sketches/P261d9VnD)
 * Wenjun - [Homework 3, Cat Paws](https://editor.p5js.org/Wenjun/sketches/CC-j3cPWt)
+* Adrian - [Homework 3, Face number 3](https://editor.p5js.org/adrianrjones/sketches/DQ4veHcCW)
