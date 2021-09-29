@@ -50,3 +50,4 @@
 * Wenjun - [Homework 3, Cat Paws](https://editor.p5js.org/Wenjun/sketches/CC-j3cPWt)
 * Adrian - [Homework 3, Face number 3](https://editor.p5js.org/adrianrjones/sketches/DQ4veHcCW)
 * Daniel - [Homework 3, Bonkers Disney](https://editor.p5js.org/DanielEduardoAshley/sketches/-4OyejzGo)
+* Emily - [Homework 3, Mochi](https://editor.p5js.org/PeanutEmnms/sketches/vBMebjKL3)
