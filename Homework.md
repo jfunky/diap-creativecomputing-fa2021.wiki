@@ -59,4 +59,4 @@
 
 * Adrian - [Homework 4, musical circles](https://editor.p5js.org/adrianrjones/sketches/IlLEOfFX2)
 * Tiffany [Lion King](https://editor.p5js.org/Lola-libre/sketches/Iyb520rlB)
-* Wenjun [Sleepy Cat](https://editor.p5js.org/Wenjun/sketches/zbo8_uFRJ)
+* Wenjun - [Sleepy Cat](https://editor.p5js.org/Wenjun/sketches/zbo8_uFRJ)
