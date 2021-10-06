@@ -62,3 +62,4 @@
 * Wenjun - [Sleepy Cat](https://editor.p5js.org/Wenjun/sketches/zbo8_uFRJ)
 * Sierra - [laser pointer](https://editor.p5js.org/sierra-b98/sketches/PCBjHiwNs)
 * Daniel - [Extending Wallpaper](https://editor.p5js.org/DanielEduardoAshley/sketches/lMh8oCb3g)
+*Loretta - [Art Sound Amplitudes] (https://editor.p5js.org/lorettaaaa/sketches/t5UqXa9S-)
