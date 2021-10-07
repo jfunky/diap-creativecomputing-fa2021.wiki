@@ -1,46 +1,28 @@
 ## Assignment #1 - due September 1st
 
 * Jasmine - [Example link](https://editor.p5js.org/jfunky/sketches/yX-IbGpXO)
-
 * Sierra - [Homework, Face](https://editor.p5js.org/sierra-b98/sketches/MTERI99Ap)
-
 * Adrian - <a href="https://editor.p5js.org/adrianrjones/sketches/FijSxibM-" target="_blank">[Face] </a>
-
 * Wenjun - [Homework 1, Cat Face](https://editor.p5js.org/Wenjun/sketches/n_Yx_mxhe)
-
 * Yiyuan - https://preview.p5js.org/tangyiiyuan/present/VA-DUpdAG
-
 * Bellón- [la face](https://editor.p5js.org/eltib22/full/1_OfEvWvd)
-
 * Tiffany - https://editor.p5js.org/Lola-libre/full/4uxW0LLah
-
 * Daniel - https://editor.p5js.org/DanielEduardoAshley/sketches/_ndOHVD4N
-
 * Victor - [Homework](https://editor.p5js.org/nighted/sketches/Ud18XbZpA)
-
 * Loretta - https://editor.p5js.org/lorettaaaa/sketches/JiBhnI0vw
-
 * Emily - [Homework 1](https://editor.p5js.org/PeanutEmnms/sketches/05mf7EmsN)
 
 
 ## Assignment #2 - due September 22nd
 
 * Wenjun - [Homework 2, Cat Face](https://editor.p5js.org/Wenjun/sketches/dMgJM_jUy)
-
 * Sierra - [Homework 2, Cat Face](https://editor.p5js.org/sierra-b98/sketches/PCBjHiwNs)
-
 * Yiyuan - https://preview.p5js.org/tangyiiyuan/present/S44tkfHja
-
 * Emily - https://preview.p5js.org/PeanutEmnms/present/vy0tmRbEX
-
 * Adrian - [Homework 2, Face](https://editor.p5js.org/adrianrjones/sketches/FijSxibM-)
-
 * Daniel - [Homework 2, Mickey Reimagined](https://editor.p5js.org/DanielEduardoAshley/sketches/-4OyejzGo)
-
 * Loretta - https://editor.p5js.org/lorettaaaa/sketches/bRdM3w5qd
-
 * Bellón - https://editor.p5js.org/eltib22/full/_cqrCkPA0
-
 * Tiffany - [surprise](https://editor.p5js.org/Lola-libre/sketches/FxnjT9ZtD)
 
 
@@ -64,3 +46,5 @@
 * Daniel - [Extending Wallpaper](https://editor.p5js.org/DanielEduardoAshley/sketches/lMh8oCb3g)
 * Loretta - [Art Sound Amplitudes](https://editor.p5js.org/lorettaaaa/sketches/t5UqXa9S-)
 * Yiyuan - https://preview.p5js.org/tangyiiyuan/present/W-ljTapVU
+
+## Assignment #5 - due October 13th
