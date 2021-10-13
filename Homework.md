@@ -50,3 +50,5 @@
 ## Assignment #5 - due October 13th
 
 * Sierra - [Blood Splat](https://editor.p5js.org/sierra-b98/sketches/wfwtz6HWi)
+
+* Wenjun - [Sleepy Cat 2](https://editor.p5js.org/Wenjun/sketches/3WsTjv6bc)
