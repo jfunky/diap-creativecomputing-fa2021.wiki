@@ -48,3 +48,5 @@
 * Yiyuan - https://preview.p5js.org/tangyiiyuan/present/W-ljTapVU
 
 ## Assignment #5 - due October 13th
+
+* Sierra - [Blood Splat](https://editor.p5js.org/sierra-b98/sketches/wfwtz6HWi)
