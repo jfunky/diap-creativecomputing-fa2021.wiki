@@ -52,3 +52,5 @@
 * Sierra - [Blood Splat](https://editor.p5js.org/sierra-b98/sketches/wfwtz6HWi)
 
 * Wenjun - [Sleepy Cat 2](https://editor.p5js.org/Wenjun/sketches/3WsTjv6bc)
+
+* Adrian - [Music Array With Classes][https://editor.p5js.org/adrianrjones/sketches/vTjgYZZBF]
