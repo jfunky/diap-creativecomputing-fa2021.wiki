@@ -24,6 +24,7 @@
 * Loretta - https://editor.p5js.org/lorettaaaa/sketches/bRdM3w5qd
 * Bellón - https://editor.p5js.org/eltib22/full/_cqrCkPA0
 * Tiffany - [surprise](https://editor.p5js.org/Lola-libre/sketches/FxnjT9ZtD)
+* Victor - https://editor.p5js.org/nighted/sketches/-MzWBn8Q_
 
 
 ## Assignment #3 - due September 29th
@@ -36,6 +37,7 @@
 * Loretta -[Homework 3, Olive Wallpaper](https://editor.p5js.org/lorettaaaa/sketches/oerM4UOQH)
 * Tiffany - [stretch luna](https://editor.p5js.org/Lola-libre/sketches/lRQmWFCXr)
 * Yiyuan - https://editor.p5js.org/tangyiiyuan/sketches/vUuelCI28
+* Victor - 
 
 ## Assignment #4 - due October 6th
 
@@ -46,6 +48,7 @@
 * Daniel - [Extending Wallpaper](https://editor.p5js.org/DanielEduardoAshley/sketches/lMh8oCb3g)
 * Loretta - [Art Sound Amplitudes](https://editor.p5js.org/lorettaaaa/sketches/t5UqXa9S-)
 * Yiyuan - https://preview.p5js.org/tangyiiyuan/present/W-ljTapVU
+* Victor - https://editor.p5js.org/nighted/sketches/BNtdGREhK
 
 ## Assignment #5 - due October 13th
 
@@ -58,3 +61,5 @@
 * Loretta - [pastel head](https://editor.p5js.org/lorettaaaa/sketches/3B-8RMPPJ)
 
 * Tiffany - [unicorn bubbles](https://editor.p5js.org/Lola-libre/sketches/9MNvOlpA8)
+
+* Vitor Pinnock - https://editor.p5js.org/nighted/sketches/3qZAUsd9J
