@@ -63,3 +63,6 @@
 * Tiffany - [unicorn bubbles](https://editor.p5js.org/Lola-libre/sketches/9MNvOlpA8)
 
 * Vitor Pinnock - https://editor.p5js.org/nighted/sketches/3qZAUsd9J
+
+
+## Assignment #7 - due October 27th
