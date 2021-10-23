@@ -37,7 +37,7 @@
 * Loretta -[Homework 3, Olive Wallpaper](https://editor.p5js.org/lorettaaaa/sketches/oerM4UOQH)
 * Tiffany - [stretch luna](https://editor.p5js.org/Lola-libre/sketches/lRQmWFCXr)
 * Yiyuan - https://editor.p5js.org/tangyiiyuan/sketches/vUuelCI28
-* Victor - 
+* Victor - https://editor.p5js.org/nighted/sketches/9lwWsnWOX
 
 ## Assignment #4 - due October 6th
 
