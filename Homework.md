@@ -66,3 +66,5 @@
 
 
 ## Assignment #7 - due October 27th
+
+* Sierra [2 leds](https://drive.google.com/drive/folders/1_N2rCWt-aOFnAa06jgQud1og_opQiiyw?usp=sharing)
