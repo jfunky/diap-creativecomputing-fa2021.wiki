@@ -70,3 +70,4 @@
 * Sierra [2 leds](https://drive.google.com/drive/folders/1_N2rCWt-aOFnAa06jgQud1og_opQiiyw?usp=sharing)
 * Adrian [custom button / led](https://drive.google.com/file/d/1ojeZ_2Q6xI0iuA2X08EjwYiKRLBZ4afo/view?usp=sharing)
 * Victor [6 leds] ([Drive Link](https://drive.google.com/drive/folders/1kgkI6shAmETMxplOtaAwYTTpRKdoRDPb?usp=sharing))
+* Emily [https://drive.google.com/drive/folders/1tXAp3RmqtD7InqenZzvPnQjp5Z5LySQY?usp=sharing]
