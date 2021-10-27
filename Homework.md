@@ -68,3 +68,4 @@
 ## Assignment #7 - due October 27th
 
 * Sierra [2 leds](https://drive.google.com/drive/folders/1_N2rCWt-aOFnAa06jgQud1og_opQiiyw?usp=sharing)
+* Adrian [custom button / led](https://drive.google.com/file/d/1ojeZ_2Q6xI0iuA2X08EjwYiKRLBZ4afo/view?usp=sharing)
