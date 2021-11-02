@@ -74,3 +74,5 @@
 * Wenjun [2 leds](https://drive.google.com/drive/folders/1MNOSBB1-F03TgkTh6jkOmss9U1j7-WDv?usp=sharing)
 
 ## Assignment #8 - due November 3rd
+
+* Emily - Temperature Sensor - https://drive.google.com/file/d/1nyF5JITgPuw3xPoMixWuJb46feTi_1pG/view?usp=sharing 
