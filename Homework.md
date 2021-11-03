@@ -83,3 +83,4 @@
 https://drive.google.com/file/d/1kZYDqCqUEMqTXxw5259GYOEosjMXevn2/view?usp=sharing
 * Victor - Moisture meter - https://github.com/victorpinnock/Moisturemeter
 * Adrian - [Sensor](https://drive.google.com/file/d/1itYVsiR13m7XaHrO5mPNIg2Sa0Db_qio/view?usp=sharing) 
+* Tiffany photo sensor https://drive.google.com/file/d/1ubDrC90UeSmSRp21K97gI_ourQcoQo7x/view?usp=sharing
