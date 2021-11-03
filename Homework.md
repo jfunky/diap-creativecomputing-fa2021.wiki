@@ -78,3 +78,4 @@
 ## Assignment #8 - due November 3rd
 
 * Emily - Temperature Sensor - https://drive.google.com/file/d/1nyF5JITgPuw3xPoMixWuJb46feTi_1pG/view?usp=sharing 
+* Wenjun - Force Sensor & Pressure Sensor - https://drive.google.com/drive/folders/14vBqB8sOuMpAv2iqRuH-Dwo-xqPbR-kF?usp=sharing 
