@@ -81,3 +81,4 @@
 * Wenjun - Force Sensor & Pressure Sensor - https://drive.google.com/drive/folders/14vBqB8sOuMpAv2iqRuH-Dwo-xqPbR-kF?usp=sharing 
 * Loretta - Sound and Temperature sensor - https://drive.google.com/file/d/1M44dc1Vbun00B3-Y41hOcs1D0jXp1Nq8/view?usp=sharing
 https://drive.google.com/file/d/1kZYDqCqUEMqTXxw5259GYOEosjMXevn2/view?usp=sharing
+* Victor - Moisture meter - https://github.com/victorpinnock/Moisturemeter
