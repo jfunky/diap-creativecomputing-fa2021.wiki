@@ -73,6 +73,7 @@
 * Emily [link](https://drive.google.com/drive/folders/1tXAp3RmqtD7InqenZzvPnQjp5Z5LySQY?usp=sharing)
 * Wenjun [2 leds](https://drive.google.com/drive/folders/1MNOSBB1-F03TgkTh6jkOmss9U1j7-WDv?usp=sharing)
 * Tiffany https://drive.google.com/drive/folders/13cU6OQnTX8t7Evmpf3KAs0tm4srGJykW?usp=sharing
+* Yiyuan https://drive.google.com/drive/folders/1rrnR09JsxDIN1nIC4rCtUPzPG2f1bGEU?usp=sharing
 
 ## Assignment #8 - due November 3rd
 
