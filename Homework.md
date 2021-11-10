@@ -84,6 +84,7 @@ https://drive.google.com/file/d/1kZYDqCqUEMqTXxw5259GYOEosjMXevn2/view?usp=shari
 * Victor - Moisture meter - https://github.com/victorpinnock/Moisturemeter
 * Adrian - [Sensor](https://drive.google.com/file/d/1itYVsiR13m7XaHrO5mPNIg2Sa0Db_qio/view?usp=sharing) 
 * Tiffany photo sensor https://drive.google.com/file/d/1ubDrC90UeSmSRp21K97gI_ourQcoQo7x/view?usp=sharing
+* Sierra - [Sound Sensor](https://drive.google.com/drive/folders/1neRHnE-U3O5vDAMphGqFBp-PLWC15e1D?usp=sharing)
 
 ## Assignment #9 - due November 10th
 * Adrian - [Servo + Pentometer](https://drive.google.com/file/d/19hEABdsNdg8fQyWOz5ypcwDSB3VOF_Pa/view?usp=sharing)
