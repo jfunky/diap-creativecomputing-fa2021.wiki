@@ -87,3 +87,4 @@ https://drive.google.com/file/d/1kZYDqCqUEMqTXxw5259GYOEosjMXevn2/view?usp=shari
 
 ## Assignment #9 - due November 10th
 * Adrian - [Servo + Pentometer](https://drive.google.com/file/d/19hEABdsNdg8fQyWOz5ypcwDSB3VOF_Pa/view?usp=sharing)
+* Wenjun - [force sensor controls moto and LEDs](https://github.com/wwwenjunnn/sauce-bottle-button/commit/3467f86c377860b2a726e1df4c93f1a981f75c7b)
