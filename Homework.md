@@ -94,4 +94,4 @@ https://drive.google.com/file/d/1kZYDqCqUEMqTXxw5259GYOEosjMXevn2/view?usp=shari
 * Sierra - [Touch Motor](https://drive.google.com/drive/folders/1s4Et4ztjeDOaRdFgA-skGN4-rus7IOH_?usp=sharing)
 
 ## Assignment #10 - due November 17th
-* Wenjun - [pressure sensitive cat](https://drive.google.com/drive/folders/1P61iKu965tkpYaVdS90lDZIgFBWAinZK?usp=sharing)[p5js](https://editor.p5js.org/Wenjun/sketches/y2yPdz-OG)
+* Wenjun - [pressure sensitive cat](https://drive.google.com/drive/folders/1P61iKu965tkpYaVdS90lDZIgFBWAinZK?usp=sharing), [p5js](https://editor.p5js.org/Wenjun/sketches/y2yPdz-OG)
