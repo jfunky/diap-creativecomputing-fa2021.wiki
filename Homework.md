@@ -91,3 +91,4 @@ https://drive.google.com/file/d/1kZYDqCqUEMqTXxw5259GYOEosjMXevn2/view?usp=shari
 * Wenjun - [force sensor controls moto and LEDs](https://github.com/wwwenjunnn/sauce-bottle-button/commit/3467f86c377860b2a726e1df4c93f1a981f75c7b)
 * Victor - [Humidity Controlled Water Pump](https://drive.google.com/drive/folders/1h2d3LR6SHnRTvY7Yd8jCC-cn5t1d-fXo?usp=sharing)
 * Loretta - [Force sensitive resistor, servo](https://drive.google.com/file/d/1jZrPIrBAEfTTeFS9KfvZw8ryuiRzxj-K/view?usp=sharing)
+* Sierra - [Touch Motor](https://drive.google.com/drive/folders/1s4Et4ztjeDOaRdFgA-skGN4-rus7IOH_?usp=sharing)
