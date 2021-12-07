@@ -65,6 +65,8 @@
 
 * Vitor Pinnock - https://editor.p5js.org/nighted/sketches/3qZAUsd9J
 
+* Emily - https://editor.p5js.org/PeanutEmnms/full/CbBP0sCoP
+
 
 ## Assignment #7 - due October 27th
 
