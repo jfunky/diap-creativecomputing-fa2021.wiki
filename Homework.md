@@ -49,6 +49,7 @@
 * Loretta - [Art Sound Amplitudes](https://editor.p5js.org/lorettaaaa/sketches/t5UqXa9S-)
 * Yiyuan - https://preview.p5js.org/tangyiiyuan/present/W-ljTapVU
 * Victor - https://editor.p5js.org/nighted/sketches/BNtdGREhK
+* Emily - https://editor.p5js.org/PeanutEmnms/full/xt8v80GWQ
 
 ## Assignment #5 - due October 13th
 
