@@ -100,3 +100,6 @@ https://drive.google.com/file/d/1kZYDqCqUEMqTXxw5259GYOEosjMXevn2/view?usp=shari
 
 ## Assignment #10 - due November 17th
 * Wenjun - [pressure sensitive cat](https://drive.google.com/drive/folders/1P61iKu965tkpYaVdS90lDZIgFBWAinZK?usp=sharing), [p5js code](https://editor.p5js.org/Wenjun/sketches/y2yPdz-OG)
+
+## Bellón Make-Up Folders
+* Star as Function Recursion - (https://editor.p5js.org/eltib22/sketches/geZEwiM8K), Successful recursion of the Estar shape, but 'size' parameter not functional yet for a few reasons. To make possible, the vertices must refer to the a 'center' set of coordinates so that that relation between vertices can be manipulated/ scaled. But rather than reconstruct the Estar shape/func, I'm able to rotate which approximates scaling. 
